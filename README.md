@@ -1,4 +1,4 @@
-# project-management-dashboard
+# dsis-dashboard
 
 A React application built with Vite for project management and visualization.
 
